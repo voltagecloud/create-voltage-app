@@ -1,5 +1,12 @@
 # create-voltage-app
 
+> [!WARNING]
+> **This project is deprecated and no longer maintained.** It does not work with the latest Voltage API, and the infrastructure nodes it connects to are now available only to enterprise customers.
+>
+> To build with Voltage today, start with the [Voltage documentation](https://docs.voltage.cloud).
+
+The rest of this README is kept for reference.
+
 Kickstart your new bitcoin lightning app in less than a minute with 1 command:
 
 ```
